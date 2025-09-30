@@ -1,0 +1,507 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-weight: bold;
+    font-style: normal;
+    background: black;
+    font-family: "Montserrat", sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 125px;
+    padding: 1rem 2rem;
+    background-color: rgb(255, 187, 0);
+    color: rgb(10, 10, 10);
+}
+
+.logo a {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    display: flex;
+    text-decoration: none;
+    color: rgb(15, 15, 15);
+    transition: color 0.3s ease;
+    transition: transform 0.5s;
+}
+
+.nav-links a:hover {
+    color: rgb(255, 255, 255);
+    transform: scale(1.1);
+}
+
+.content {
+    grid-template-rows: 50% 50%;
+    color: rgb(255, 187, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 80px;
+}
+
+.text {
+    max-width: 50%;
+}
+
+.text h3 {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.text h1 {
+    font-size: 48px;
+    font-weight: 700;
+    */ margin: 10px 0;
+}
+
+.text h2 {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.text h2 span {
+    color: rgb(255, 187, 0);
+}
+
+.text p {
+    margin: 20px 0;
+    font-weight: 400;
+    line-height: 1.5;
+    color: rgb(255, 187, 0)
+}
+
+.a17 img {
+    width: 440px;
+
+}
+
+.icons {
+    display: inline-flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 35px;
+    padding-top: 14px;
+}
+
+.icons a {
+    color: rgb(255, 187, 0);
+    font-size: 40px;
+    transition: transform 0.5s;
+
+}
+
+.icons a:hover {
+    transform: scale(1.5);
+    color: #fff;
+}
+
+
+.btn {
+    font-size: 18px;
+    height: 45px;
+    width: 211px;
+    padding: 9px;
+    border-radius: 24px;
+    border-color: white;
+    background: rgb(255, 187, 0);
+    margin: -9px;
+    line-height: 21px;
+    align-items: center;
+    transition: transform 0.5s;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+}
+
+.btn :hover {
+    transform: scale(1.1);
+}
+
+
+.contact {
+  background: #000; /* black background */
+  color: #fff;
+  padding: 60px 10%;
+  text-align: center;
+  font-family: "Montserrat";
+}
+
+.contact h2 {
+  color: rgb(255, 187, 0); /* yellow heading */
+  font-size: 2rem;
+  margin-bottom: 15px;
+  font-weight: 400;
+  
+}
+
+.contact p {
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+.contact form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 12px;
+  border: 2px solid rgb(255, 187, 0);
+  border-radius: 25px;
+  background: #111;
+  color: #fff;
+  font-size: 15px;
+}
+
+.contact input::placeholder,
+.contact textarea::placeholder {
+  color: #aaa;
+  font-family: "Montserrat";
+  
+
+}
+
+.contact button {
+  background: rgb(255, 187, 0);
+  color: #000;
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  font-family: "Montserrat";
+  font-size: 15px;
+  width: 160px;
+  margin-left: 150px;
+}
+
+.contact button:hover {
+  background: #e0a800; 
+  box-shadow: 0 0 15px #ffc400;
+  transform: scale(1.1);/* darker yellow on hover */
+}
+
+/*about*/
+.about-sec {
+    grid-template-rows: 100%;
+    background-color: aqua;
+    color: rgb(255, 174, 0);
+    font-weight: bold;
+    font-style: normal;
+    background: black;
+}
+
+.about-sec h1 {
+    text-align: center;
+    align-items: center;
+    font-size: 35px;
+    font-weight: 400;
+    /*font-weight: 600*/
+    font-family: 'Montserrat';
+}
+
+.about-sec p {
+    text-align: center;
+    margin-top: 8px;
+    line-height: 32px;
+    font-size: 19px;
+    padding-bottom: 17px ;
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-style: normal;
+    margin: 26px;
+}
+
+.about-sec b {
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+
+/* Projects Section */
+
+.projects {
+    padding: 30px 20px;
+    background: #000000;
+    color: #fff;
+    text-align: center;
+    font-family: "Montserrat";
+}
+
+.projects-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.projects h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: rgb(255, 174, 0);
+}
+
+.projects p {
+    margin-bottom: 40px;
+    color: #ccc;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    /*font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;*/
+    font-weight: 400;
+}
+
+.project-card {
+    background: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 20px;
+    text-align: left;
+}
+
+.project-info h3 {
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    margin-bottom: 15px;
+    color: #ccc;
+}
+
+.project-info .btn {
+    padding: 8px 20px;
+    background: rgb(255, 174, 0);
+    color: #0f172a;
+    font-size: 14px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.project-info .btn:hover {
+    box-shadow: 0 0 15px #ffc400;
+}
+
+.read {
+    margin-top: 19px;
+    width: 172px;
+    height: 41px;
+    border-radius: 21px;
+    font-size: 14px;
+    background: rgb(255, 187, 0);
+    font-weight: 600;
+    font-family: 'montserrat';
+}
+
+
+
+.skills {
+    background: #000;
+    padding: 15px 10%;
+}
+
+.skills h2 {
+    color: #ffb400;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.skill {
+    background: #111;
+    padding: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.skill h3 {
+    color: #ffb400;
+    margin-bottom: 15px;
+}
+
+.skill ul {
+    list-style: none;
+}
+
+.skill ul li {
+    margin-bottom: 8px;
+    color: #ccc;
+}
+
+.skill:hover {
+    transform: translateY(-5px);
+    background: #1a1a1a;
+}
+
+
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: black;
+}
+
+/*resp*/
+/* ===== Responsive Design ===== */
+
+/* Tablets */
+@media (max-width: 992px) {
+    .content {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .text {
+        max-width: 100%;
+    }
+
+    .a17 img {
+        width: 300px;
+        margin-top: 20px;
+    }
+
+    .navbar {
+        padding: 1rem;
+    }
+
+    .nav-links li {
+        margin-left: 15px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    /* Navbar stack */
+    .nav-links {
+        flex-direction: column;
+        position: fixed;
+        top: 60px;
+        right: -100%;
+        background: rgb(255, 187, 0);
+        width: 200px;
+        transition: right 0.3s ease;
+        padding: 15px 0;
+
+    }
+
+    .btn {
+        display: none;
+    }
+
+    .nav-links.show {
+        right: 0;
+    }
+
+    .nav-links li {
+        margin: 15px 0;
+    }
+
+    /* Content */
+    .content {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .text h1 {
+        font-size: 28px;
+    }
+
+    .text h2 {
+        font-size: 20px;
+    }
+
+    .text p {
+        font-size: 14px;
+        margin: 15px 0;
+    }
+
+    .a17 img {
+        width: 220px;
+    }
+
+    .about-sec p {
+        font-size: 16px;
+        line-height: 1.4;
+        padding: 0 10px;
+    }
+    .project-info .btn{
+        display: flex;
+        flex-direction: column;
+        width: 115px;
+        padding: 3px;
+        height: 27px;
+    }
+
+    /* Skills grid: 1 column */
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        position: fixed;
+    }
+    .contact button{
+        width: 160px;
+        margin-left: 84px;
+    }
+}
+
+
+
